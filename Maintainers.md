@@ -21,7 +21,7 @@ Maintainers are your friend forever 😄. They are vastly different from moderat
 </th>
 
 <th align="center">
-<a href="https://github.com/VickyMerzOwn"><img src="https://avatars.githubusercontent.com/u/76819610?v=4" width="100px;"><br><sub>Satvik Vemiuganti
+<a href="https://github.com/VickyMerzOwn"><img src="https://avatars.githubusercontent.com/u/76819610?v=4" width="100px;"><br><sub>Satvik Vemuganti
 </sub></a><br>
 </th>
 </tr>
