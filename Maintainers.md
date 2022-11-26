@@ -11,17 +11,17 @@ Maintainers are your friend forever 😄. They are vastly different from moderat
 </th>
 
 <th align="center">
-<a href="https://github.com/Ananyaiitbhilai"><img src="https://avatars.githubusercontent.com/u/57873504?v=4" width="100px;"><br><sub>Chaitanya Bisht
+<a href="https://github.com/chaitanyabisht"><img src="https://avatars.githubusercontent.com/u/63919815?v=4" width="100px;"><br><sub>Chaitanya Bisht
 </sub></a><br>
 </th>
 
 <th align="center">
-<a href="https://github.com/Ananyaiitbhilai"><img src="https://maanas-talwar.github.io/MTphoto.jpeg" width="100px;"><br><sub>Maanas Talwar
+<a href="https://github.com/maanas-talwar"><img src="https://maanas-talwar.github.io/MTphoto.jpeg" width="100px;"><br><sub>Maanas Talwar
 </sub></a><br>
 </th>
 
 <th align="center">
-<a href="https://github.com/Ananyaiitbhilai"><img src="https://avatars.githubusercontent.com/u/76819610?v=4" width="100px;"><br><sub>Satvik Vemiuganti
+<a href="https://github.com/VickyMerzOwn"><img src="https://avatars.githubusercontent.com/u/76819610?v=4" width="100px;"><br><sub>Satvik Vemiuganti
 </sub></a><br>
 </th>
 </tr>
